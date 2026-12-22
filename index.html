@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Signature Lab · Registrar's Desk</title>
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="keylib.js"></script>
+  <script defer src="siglib.js"></script>
+  <script defer src="lab.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">REGISTRAR'S DESK · PRACTICE KEYS ONLY</p>
+      <h1>Signature Lab</h1>
+      <p>Sign a certificate with a private key. Then let anyone check it with the public key. Change one character and check again.</p>
+    </header>
+
+    <div class="choices" role="group" aria-label="Choose an assignment task">
+      <button type="button" data-task="1" aria-pressed="true">1 · Sign</button>
+      <button type="button" data-task="2" aria-pressed="false">2 · Verify</button>
+      <button type="button" data-task="3" aria-pressed="false">3 · Tamper and explain</button>
+    </div>
+    <p id="task-help" class="taskhelp" role="status"></p>
+
+    <section class="panel" id="sign-panel" aria-labelledby="sign-title">
+      <h2 id="sign-title">Registrar: sign a certificate</h2>
+      <p class="hint">Keys are generated in this tab and never leave it. Never type a real private key or recovery phrase here.</p>
+      <div class="actions"><button id="gen" type="button">🎲 Generate key pair</button></div>
+      <div class="grid">
+        <label for="priv">Private key <span class="tag never">NEVER SHARE</span></label>
+        <input id="priv" class="mono secret" readonly placeholder="Click Generate key pair">
+        <label for="pub">Public key <span class="tag ok">PUBLISH</span></label>
+        <input id="pub" class="mono" readonly>
+        <label for="msg">Message</label>
+        <input id="msg" class="mono" value="Certificate 2026 issued to " spellcheck="false" autocomplete="off">
+      </div>
+      <div class="actions"><button id="sign" type="button" class="primary">✍ Sign message</button></div>
+      <label for="sig">Signature (r ‖ s, 64 bytes)</label>
+      <textarea id="sig" class="mono" rows="2" readonly></textarea>
+      <p id="sign-status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" id="verify-panel" hidden aria-labelledby="verify-title">
+      <h2 id="verify-title">Anyone: verify a certificate</h2>
+      <p class="hint">A verifier only gets three public things: the message, the public key and the signature. No private key.</p>
+      <div class="actions"><button id="fill" type="button">⇩ Fill from the Sign panel</button></div>
+      <div class="grid">
+        <label for="vmsg">Message</label>
+        <input id="vmsg" class="mono" spellcheck="false" autocomplete="off">
+        <label for="vpub">Public key</label>
+        <input id="vpub" class="mono" spellcheck="false" autocomplete="off">
+        <label for="vsig">Signature</label>
+        <textarea id="vsig" class="mono" rows="2" spellcheck="false"></textarea>
+      </div>
+      <div class="actions"><button id="verify" type="button" class="primary">🔍 Verify</button></div>
+      <p id="verdict" class="verdict" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel" id="note-box" hidden>
+      <h2>Your explanation</h2>
+      <label id="note-q" for="note">In 2 or 3 sentences: which character did you change, why did verification fail, and what does a valid signature prove?</label>
+      <textarea id="note" rows="4" maxlength="700" spellcheck="true" placeholder="Write in your own words. It stays in this tab."></textarea>
+      <p class="hint"><span id="count">0</span> words</p>
+    </section>
+    <noscript><p>Turn on JavaScript. Nothing is sent to a server.</p></noscript>
+  </main>
+</body>
+</html>
