@@ -16,6 +16,7 @@
       <p class="eyebrow">REGISTRAR'S DESK · PRACTICE KEYS ONLY</p>
       <h1>Signature Lab</h1>
       <p>Sign a certificate with a private key. Then let anyone check it with the public key. Change one character and check again.</p>
+      <p class="hint" style="margin:0">Teaching lab: ECDSA on secp256k1 over the SHA-256 hash of plain text, with r and s shown as 64 bytes. Real Bitcoin and Ethereum signatures sign transaction data and are encoded differently.</p>
     </header>
 
     <div class="choices" role="group" aria-label="Choose an assignment task">
@@ -38,7 +39,7 @@
         <input id="msg" class="mono" value="Certificate 2026 issued to " spellcheck="false" autocomplete="off">
       </div>
       <div class="actions"><button id="sign" type="button" class="primary">✍ Sign message</button></div>
-      <label for="sig">Signature (r ‖ s, 64 bytes)</label>
+      <label for="sig">Signature (r ‖ s, 64 bytes in this lab)</label>
       <textarea id="sig" class="mono" rows="2" readonly></textarea>
       <p id="sign-status" class="status" role="status" aria-live="polite"></p>
     </section>

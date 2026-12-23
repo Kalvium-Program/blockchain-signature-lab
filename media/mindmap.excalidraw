@@ -797,8 +797,8 @@
       "seed": 22,
       "version": 1,
       "versionNonce": 22,
-      "text": "Hash the message\n(SHA-256)",
-      "originalText": "Hash the message\n(SHA-256)",
+      "text": "Hash the message\n(lab: SHA-256)",
+      "originalText": "Hash the message\n(lab: SHA-256)",
       "fontSize": 17,
       "fontFamily": 1,
       "textAlign": "center",
@@ -807,7 +807,7 @@
       "lineHeight": 1.25,
       "baseline": 17,
       "autoResize": true,
-      "rawText": "Hash the message\n(SHA-256)"
+      "rawText": "Hash the message\n(lab: SHA-256)"
     },
     {
       "angle": 0,
@@ -937,8 +937,8 @@
       "seed": 26,
       "version": 1,
       "versionNonce": 26,
-      "text": "64-byte\nsignature",
-      "originalText": "64-byte\nsignature",
+      "text": "r and s\n(64 bytes in lab)",
+      "originalText": "r and s\n(64 bytes in lab)",
       "fontSize": 17,
       "fontFamily": 1,
       "textAlign": "center",
@@ -947,7 +947,7 @@
       "lineHeight": 1.25,
       "baseline": 17,
       "autoResize": true,
-      "rawText": "64-byte\nsignature"
+      "rawText": "r and s\n(64 bytes in lab)"
     },
     {
       "angle": 0,
@@ -2525,8 +2525,8 @@
       "seed": 70,
       "version": 1,
       "versionNonce": 70,
-      "text": "Every blockchain\ntransaction",
-      "originalText": "Every blockchain\ntransaction",
+      "text": "Bitcoin and\nEthereum transactions",
+      "originalText": "Bitcoin and\nEthereum transactions",
       "fontSize": 17,
       "fontFamily": 1,
       "textAlign": "center",
@@ -2535,7 +2535,7 @@
       "lineHeight": 1.25,
       "baseline": 17,
       "autoResize": true,
-      "rawText": "Every blockchain\ntransaction"
+      "rawText": "Bitcoin and\nEthereum transactions"
     },
     {
       "angle": 0,
